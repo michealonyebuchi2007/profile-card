@@ -7,17 +7,19 @@
 body{
   background-color: #e4ebed;
   width: 100%;
-  height: 100vh;
+  min-height: 100vh;      /* was height */
   display: flex;
   justify-content: center;
   align-items: center;
 }
+
 .parent{
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
   gap: 24px;
+  padding: 24px 16px;     /* top/bottom space */
 }
 .card-container{
   position: relative; 
